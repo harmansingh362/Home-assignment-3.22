@@ -1,3 +1,3 @@
-#experience at gndec(bold)
+experience at gndec
 ##first day in college (30 august)
 My first day at gndec was very amazing.I went to college at sharp 9:00 in morning and went straight to gurudwara sahib in college.Then after hearing kirtan and taking blessings of waheguru ji we all went to take snacks and other refreshments. After taking refreshments all the students headed towards the auditorium. Outside the auditorium we all registered ourselves and the management gave us a beautiful file holder consisting prospects of college. Inside the auditorium there were many students of ncc who were standing there to guide other students. The stage was beautiful decorated and then for the first time we say Harpreet mam who were introduced by our anchor of the program miss Taran.Then after having a sweet discussion with Harpreet mam the chief guest of the program came.
